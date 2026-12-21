@@ -1,4 +1,4 @@
-namespace ResearchTeamApp
+namespace TeamProjectVar3
 {
     public enum TimeFrame
     {

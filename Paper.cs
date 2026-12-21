@@ -1,7 +1,6 @@
 using System;
 
-namespace ResearchTeamApp
-{
+namespace TeamProjectVar3{
     public class Paper
     {
         public string Title { get; set; }

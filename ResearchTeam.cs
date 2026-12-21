@@ -1,8 +1,7 @@
 using System;
 using System.Text;
 
-namespace ResearchTeamApp
-{
+namespace TeamProjectVar3{
     public class ResearchTeam
     {
         private string researchTopic;

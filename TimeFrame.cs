@@ -1,4 +1,5 @@
-namespace TeamProjectVar3{
+namespace TeamProjectVar3
+{
     public enum TimeFrame
     {
         Year,
